@@ -20,3 +20,14 @@
 
 ## Aviso
 Licença e risco legal são resumo próprio; confirme na fonte. Dados gerados em 2026-10-18.
+
+<!-- relacionados:inicio -->
+## Relacionados
+
+- [Playbooks de ativo](https://projetoindustrial.github.io/playbooks-de-ativo/): falhas típicas e diagnóstico por equipamento
+- [Simulador de rolamentos](https://projetoindustrial.github.io/bancada-rolamentos/): bancada didática com dados sintéticos
+- [Fontes de dados industriais](https://projetoindustrial.github.io/fontes-industriais/): fontes abertas por tema, com licença
+- [Caderno](https://projetoindustrial.github.io/caderno/): 61 módulos de cálculo de processo e hidráulica, offline
+
+Índice geral: [Projeto Industrial](https://projetoindustrial.github.io/)
+<!-- relacionados:fim -->

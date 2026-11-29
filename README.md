@@ -17,3 +17,14 @@ Catálogo curado de 157 fontes de dado sobre manutenção preditiva e confiabili
 
 - `fontes-industriais` (catálogo público de fontes abertas): há sobreposição parcial (48 links em comum, medidos em 18/10/2026). Os dois ficam separados de propósito: este tem curadoria e linguagem para o público geral, com foco só em manutenção.
 - `industriaedu` e `caderno`: sites irmãos, ligados no menu.
+
+<!-- relacionados:inicio -->
+## Relacionados
+
+- [Playbooks de ativo](https://projetoindustrial.github.io/playbooks-de-ativo/): falhas típicas e diagnóstico por equipamento
+- [Simulador de rolamentos](https://projetoindustrial.github.io/bancada-rolamentos/): bancada didática com dados sintéticos
+- [Fontes de dados industriais](https://projetoindustrial.github.io/fontes-industriais/): fontes abertas por tema, com licença
+- [Caderno](https://projetoindustrial.github.io/caderno/): 61 módulos de cálculo de processo e hidráulica, offline
+
+Índice geral: [Projeto Industrial](https://projetoindustrial.github.io/)
+<!-- relacionados:fim -->
