@@ -1,6 +1,6 @@
 # Manutenção — fontes de dado para manutenção preditiva
 
-> 157 fontes de dado em 8 frentes; verificação: 89 confirmadas em duas verificações independentes, 35 verificadas uma vez, 17 confirmadas com restrição de licença, 14 ambíguas, 1 não verificada (ferramenta de verificação bloqueada pelo site) e 1 indisponível na fonte oficial; risco legal: 66 de uso livre, 60 ambíguas, 23 restritas e 8 bloqueadas.
+> 157 fontes de dado em 8 frentes; verificação: 89 confirmadas em duas verificações independentes, 35 verificadas uma vez, 17 confirmadas com restrição de licença, 14 ambíguas, 1 não verificada (ferramenta de verificação bloqueada pelo site) e 1 indisponível na fonte oficial; risco legal: 64 de uso livre confirmado, 62 ambíguas, 23 restritas e 8 bloqueadas.
 
 ## Páginas
 - [Frentes de estudo](https://projetoindustrial.github.io/manutencao/frentes/)
