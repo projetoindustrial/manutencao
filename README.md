@@ -2,3 +2,9 @@
 
 - A licença exibida é um resumo e pode estar desatualizada: confirme sempre na fonte antes de reutilizar. Fontes ambíguas ou não verificadas aparecem como tal e ficam fora de "só uso livre confirmado".
 - Projeto independente, sem vínculo com as organizações citadas.
+
+## Licença
+
+- **Código** (páginas, scripts e estilos): licença MIT, ver [LICENSE](LICENSE).
+- **Organização, seleção e textos próprios** do projeto: Creative Commons Atribuição-CompartilhaIgual 4.0 Internacional (CC BY-SA 4.0), ver [LICENSE-CONTEUDO](LICENSE-CONTEUDO). Como citar: projetoindustrial, manutencao, 2026, https://github.com/projetoindustrial/manutencao
+- **Conteúdo de terceiros** (dados, marcas, imagens, fontes tipográficas): pertence aos respectivos titulares e segue as licenças de origem; confirme-a na fonte antes de reutilizar.
