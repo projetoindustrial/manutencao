@@ -311,7 +311,8 @@ header { background: color-mix(in srgb, var(--color-surface-page) 92%, transpare
   </div>
 </footer>
 
-<script>
+<script>function ligarURL(ids){var p=new URLSearchParams(location.search);ids.forEach(function(i){var e=document.getElementById(i);if(!e)return;if(p.has(i)){if(e.type==="checkbox")e.checked=p.get(i)==="1";else e.value=p.get(i)}});var g=function(){setTimeout(function(){var u=new URLSearchParams(location.search);ids.forEach(function(i){var e=document.getElementById(i);if(!e)return;var v=e.type==="checkbox"?(e.checked?"1":""):e.value;v?u.set(i,v):u.delete(i)});var s=u.toString();history.replaceState(null,"",location.pathname+(s?"?"+s:"")+location.hash)},0)};document.addEventListener("input",g);document.addEventListener("change",g);document.addEventListener("click",g)}
+
 const CLUSTER_ORDER = ["rul_ia","fundamentos","sensoriamento","iiot_twin","ia_generativa","portais","equipamento","gestao"];
 const RISK_CLASS = {
   OK:"b-ok", ABERTO:"b-ok", BAIXO:"b-ok",
@@ -372,6 +373,7 @@ fetch("data.json").then(r=>r.json()).then(d=>{
   document.getElementById("searchBox").addEventListener("input", refiltrar);
   document.getElementById("onlyOk").addEventListener("change", refiltrar);
   vb.addEventListener("change", refiltrar);
+  ligarURL(["searchBox","onlyOk","verifBox"]); refiltrar();
 }).catch(()=>{
   document.getElementById("logbook").innerHTML = '<div class="loading">Não consegui carregar data.json — confira se o arquivo está na mesma pasta do index.html.</div>';
 });
