@@ -354,27 +354,27 @@ SDK para AAS/AASX, JSON e XML
 
 ## Eclipse BaSyx Java Server SDK
 Frente: IIoT, Edge & Digital Twin | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: Licença do código; exemplos a confirmar / OK condicionado | Link: https://github.com/eclipse-basyx
-Servidores e componentes AAS || Enriquecimento PP-19 Automacao_Controle_Digital (2026-09-15/17): BaSyx Java V1; repositório arquivado/read-only em 29/07/2026; README recomenda BaSyx Java V2 para especificações IDTA atuais. [Achado: Não é dataset; atenção ao status arquivado.] || [NOTA 2026-09-17: candidato a status arquivado/legado — parece ser só demonstrador histórico do BaSyx, não dataset ativo]
+Servidores e componentes AAS — BaSyx Java V1; repositório arquivado/read-only em 29/07/2026; README recomenda BaSyx Java V2 para especificações IDTA atuais. [Ressalva: Não é dataset; atenção ao status arquivado.]
 
 ## BaSyx PDF-to-AAS
 Frente: IIoT, Edge & Digital Twin | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: MIT; documentos processados dependem da origem / OK condicionado | Link: https://github.com/eclipse-basyx/basyx-pdf-to-aas
-Conversão de PDFs técnicos para AAS || Enriquecimento PP-19 Automacao_Controle_Digital (2026-09-15/17): Pipeline Python que extrai informações de PDFs/textos e gera submodelo AAS Technical Data em JSON usando pypdfium2, ECLASS, busca PropertyLLM e LLMs; possui exemplos, avaliação e WebUI Gradio. [Achado: Não gera necessariamente um AAS completo genérico.]
+Conversão de PDFs técnicos para AAS — Pipeline Python que extrai informações de PDFs/textos e gera submodelo AAS Technical Data em JSON usando pypdfium2, ECLASS, busca PropertyLLM e LLMs; possui exemplos, avaliação e WebUI Gradio. [Ressalva: Não gera necessariamente um AAS completo genérico.]
 
 ## SMIA Dataset
 Frente: IIoT, Edge & Digital Twin | Status: Verificada uma vez | Risco legal: ambíguo | Licença: Não explicitada (código sem licença) | Link: https://www.sciencedirect.com/science/article/pii/S2665963825000673#3
-Performance evaluation dataset with CSV R scripts AASX and ontology || Enriquecimento PP-19 Automacao_Controle_Digital (2026-09-15/17): Pacote associado à arquitetura SMIA/AAS, com CSV, scripts R, arquivos AASX e ontologia; não corresponde a um dataset convencional de sensores. [Achado: Necessita confirmação do pacote suplementar exato.]
+Performance evaluation dataset with CSV R scripts AASX and ontology — Pacote associado à arquitetura SMIA/AAS, com CSV, scripts R, arquivos AASX e ontologia; não corresponde a um dataset convencional de sensores. [Ressalva: Necessita confirmação do pacote suplementar exato.]
 
 ## IDTA AAS Specifications (IEC61360)
 Frente: IIoT, Edge & Digital Twin | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: Creative Commons Attribution 4.0 International | Link: https://github.com/admin-shell-io/aas-specs-iec61360
-Especificações normativas do AAS (schemas JSON RDF XML) || Enriquecimento PP-19 Automacao_Controle_Digital (2026-09-15/17): Parte 3a da especificação AAS; cobre templates e propriedades IEC 61360, value lists/values, unidades e referências semânticas; versão V3.1.1 confirmada. [Achado: Não é dataset; deve ser classificado como especificação/recurso semântico.]
+Especificações normativas do AAS (schemas JSON RDF XML) — Parte 3a da especificação AAS; cobre templates e propriedades IEC 61360, value lists/values, unidades e referências semânticas; versão V3.1.1 confirmada. [Ressalva: Não é dataset; deve ser classificado como especificação/recurso semântico.]
 
 ## Eclipse BaSyx Demo Data
 Frente: IIoT, Edge & Digital Twin | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: Eclipse Public License (EPL) | Link: https://git.eclipse.org/c/basyx/basyx.git/tree/reference-implementations/hmi2018-demonstrator-snapshot
-Código-fonte e demonstração do middleware BaSyx || Enriquecimento PP-19 Automacao_Controle_Digital (2026-09-15/17): URL antiga associada a snapshot/demonstrador HMI 2018; não foi confirmada como dataset científico independente. [Achado: Classificação como dataset é inadequada.] || [NOTA 2026-09-17: suspeita de ser só demonstrador/código de exemplo do BaSyx, não dataset — confirmar antes de tratar como fonte de dado]
+Código-fonte e demonstração do middleware BaSyx — URL antiga associada a snapshot/demonstrador HMI 2018; não foi confirmada como dataset científico independente. [Ressalva: Classificação como dataset é inadequada.]
 
 ## PerfCam Dataset
 Frente: IIoT, Edge & Digital Twin | Status: Verificada uma vez | Risco legal: ambíguo | Licença: Não explicitada (repositório AstraZeneca) | Link: https://ieee-dataport.org/documents/experiments-dataset-perfcam-digital-twinning-production-lines-using-3d-gaussian-splatting
-Dataset para reconstrução 3D e tracking em linhas de produção || Enriquecimento PP-19 Automacao_Controle_Digital (2026-09-15/17): Dados de câmeras robóticas para reconstrução 3D, digital twins e manutenção preditiva; imagens coloridas removidas por compliance, permanecendo depth images e nuvens COLMAP raw/fused; usa Git LFS. [Achado: A ausência de color frames limita certos usos de visão.]
+Dataset para reconstrução 3D e tracking em linhas de produção — Dados de câmeras robóticas para reconstrução 3D, digital twins e manutenção preditiva; imagens coloridas removidas por compliance, permanecendo depth images e nuvens COLMAP raw/fused; usa Git LFS. [Ressalva: A ausência de color frames limita certos usos de visão.]
 
 ## Manufacturing Ontologies (DTDL - ISA95/AAS)
 Frente: IIoT, Edge & Digital Twin | Status: Verificada uma vez | Risco legal: ambíguo | Licença: Não especificada | Link: https://github.com/sandervandevelde/ManufacturingOntologies
@@ -394,7 +394,7 @@ Frente: IA Generativa aplicada | Status: Verificada uma vez | Risco legal: restr
 
 ## Robot Instructions Dataset
 Frente: IA Generativa aplicada | Status: Verificada uma vez | Risco legal: ambíguo | Licença: A verificar | Link: https://huggingface.co/datasets/milistu/robot-instructions
-Dataset para fine-tuning de LLMs em instruções para robôs industriais || Enriquecimento PP-19 Automacao_Controle_Digital (2026-09-15/17): Exemplos em Parquet/JSONL em inglês, com comando humano e saída representando chamadas de funções robóticas; aproximadamente 986 exemplos, gerados com GPT-3.5-Turbo-1106. [Achado: Saídas podem estar serializadas como string/lista.]
+Dataset para fine-tuning de LLMs em instruções para robôs industriais — Exemplos em Parquet/JSONL em inglês, com comando humano e saída representando chamadas de funções robóticas; aproximadamente 986 exemplos, gerados com GPT-3.5-Turbo-1106. [Ressalva: Saídas podem estar serializadas como string/lista.]
 
 ## Industrial MRO Metadata
 Frente: IA Generativa aplicada | Status: Verificada uma vez | Risco legal: uso livre | Licença: CC BY 4.0 / OK condicionado | Link: https://sourceforge.net/projects/qte-technologies-industrial/files/
@@ -414,7 +414,7 @@ Linguagem padrão gêmeos digitais + > 100 ontologias prontas; conversão oficia
 
 ## Eclipse Ditto — Gêmeos Digitais Genéricos + Sincronização Dispositivo-Nuvem
 Frente: IIoT, Edge & Digital Twin | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: EPL-2.0 + Apache-2.0 SPDX válido | Link: https://eclipse.org/ditto;https://github.com/eclipse-ditto
-Gêmeo-sombra persistência estado APIs prontas exemplos fábrica inteligente; integração OPC-UA/MQTT nativa || Enriquecimento PP-19 Automacao_Controle_Digital (2026-09-15/17): Framework Eclipse IoT para Things, Policies, Things Search, Gateway e Connectivity; suporta MQTT, AMQP, HTTP, WebSocket e Kafka conforme bindings documentados; execução local por Docker Compose. [Achado: Duplicata técnica de AAS-004.] || [Duplicata mesclada em 2026-09-17: AAS-004 — descrição idêntica do Eclipse Ditto, cadastrada 2x em lotes diferentes]
+Gêmeo-sombra persistência estado APIs prontas exemplos fábrica inteligente; integração OPC-UA/MQTT nativa — Framework Eclipse IoT para Things, Policies, Things Search, Gateway e Connectivity; suporta MQTT, AMQP, HTTP, WebSocket e Kafka conforme bindings documentados; execução local por Docker Compose. [Ressalva: Duplicata técnica de AAS-004.] || [Duplicata mesclada em 2026-09-17: AAS-004 — descrição idêntica do Eclipse Ditto, cadastrada 2x em lotes diferentes]
 
 ## OPC UA Companion Specification — Modelos de Domínio Padrão
 Frente: IIoT, Edge & Digital Twin | Status: Verificada uma vez | Risco legal: restrito | Licença: Especificação: aberto / conjuntos exemplo: ver individualmente — modelos base gratuitos alguns completos exigem filiação OPC F | Link: https://opcfoundation.org/developer/tools-and-libraries/unified-architecture-information-models
@@ -422,7 +422,7 @@ Modelos semânticos aprovados indústria; esqueleto oficial usado dentro de AAS
 
 ## IBM TechQA — Documentação Técnica Real Q&A
 Frente: IA Generativa aplicada | Status: Verificada uma vez | Risco legal: restrito | Licença: Artigo: CC-BY-4.0; Dados: uso acadêmico livre comercial/redistribuição exige consulta IBM — Apache-2.0 confirmado variantes | Link: https://arxiv.org/pdf/1911.02984;https://huggingface.co/datasets/ibm/TechQA;https://ibm.biz/TechQA
-1396 pares Q&A anotados manualmente baseados exclusivamente ~810 mil Technotes reais || Enriquecimento PP-19 Automacao_Controle_Digital (2026-09-15/17): 1.396 pares QA anotados manualmente, derivados de aproximadamente 810 mil Technotes/documentos técnicos IBM; três URLs representam o mesmo registro composto. [Achado: Não é especificamente industrial.]
+1396 pares Q&A anotados manualmente baseados exclusivamente ~810 mil Technotes reais — 1.396 pares QA anotados manualmente, derivados de aproximadamente 810 mil Technotes/documentos técnicos IBM; três URLs representam o mesmo registro composto. [Ressalva: Não é especificamente industrial.]
 
 ## MRO-QA / Industrial Maintenance Instruction Tuning
 Frente: IA Generativa aplicada | Status: Verificada uma vez | Risco legal: restrito | Licença: Maioria: CC-BY-4.0 ou MIT — cada conjunto mantém licença própria | Link: https://paperswithcode.com/datasets?q=maintenance+qa;https://huggingface.co/datasets/search?q=industrial+maintenance
@@ -434,7 +434,7 @@ Dataset de instruction-tuning/QA construído a partir de 906 manuais técnicos r
 
 ## Industrial Multimodal Datasets (P&ID + Diagramas + Texto)
 Frente: IA Generativa aplicada | Status: Verificada uma vez | Risco legal: ambíguo | Licença: Variável: conjuntos públicos usam CC mas frequentemente extraídos manuais proprietários com permissão limitada | Link: https://paperswithcode.com/task/industrial-document-understanding;https://huggingface.co/datasets/search?q=p&id
-Diagramas de processo fluxogramas combinados com legendas/anotações; resolve limites só-texto || Enriquecimento PP-19 Automacao_Controle_Digital (2026-09-15/17): A URL reúne recursos de P&ID, símbolos, textos, gráficos, QA e reconstrução de diagramas; exemplos encontrados incluem datasets de P&ID, PID2Graph, PIDQA e conjuntos sintéticos YOLO. [Achado: Não é um dataset único; deve ser desmembrado.] || Enriquecimento PP-25 (2026-09-17): [QC PP-25] Confirmado: registro não é um dataset único, é um ponto de busca/agregador (paperswithcode + HuggingFace search). Desmembrado em 2 fontes reais e específicas: [[P0-02-03-A]] PID2Graph e [[P0-02-03-B]] PIDQA. Manter este ID só como índice de busca geral pra outros datasets P&ID ainda não catalogados individualmente; reclassificar tipo_fonte.
+Diagramas de processo fluxogramas combinados com legendas/anotações; resolve limites só-texto — A URL reúne recursos de P&ID, símbolos, textos, gráficos, QA e reconstrução de diagramas; exemplos encontrados incluem datasets de P&ID, PID2Graph, PIDQA e conjuntos sintéticos YOLO. [Ressalva: Não é um dataset único; deve ser desmembrado.] — [QC PP-25] Confirmado: registro não é um dataset único, é um ponto de busca/agregador (paperswithcode + HuggingFace search). Desmembrado em 2 fontes reais e específicas: [[P0-02-03-A]] PID2Graph e [[P0-02-03-B]] PIDQA. Manter este ID só como índice de busca geral pra outros datasets P&ID ainda não catalogados individualmente; reclassificar tipo_fonte.
 
 ## PID2Graph (P&ID graph digitization benchmark)
 Frente: IA Generativa aplicada | Status: Verificada uma vez | Risco legal: uso livre | Licença: CC BY-SA 4.0 (registro Zenodo 14803338, DLR): exige atribuição e compartilhamento pela mesma licença. As plantas reais vêm do OPEN100 (Energy Impact Center), cuja licença o registro não detalha. Arquivo único de 9,3 GB. Artigo: arXiv:2411.13929. | Link: https://zenodo.org/records/14803338
@@ -466,11 +466,11 @@ Variante do MIMII (já catalogado como src_ind_008) para generalização de dom�
 
 ## Edge-Industrial-Anomaly-Phi3 Dataset
 Frente: IIoT, Edge & Digital Twin | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: Apache 2.0 — confirmado por 2 leituras independentes: achado original ('conteúdo conferindo perfeitamente') + fetch direto do README/dataset_info.json por Perplexity (2026-08-30, citação literal 'This dataset is released under the Apache 2.0 License'). | Link: https://huggingface.co/datasets/ssam17/Edge-Industrial-Anomaly-Phi3
-Conjunto de dados unificado de detecção de anomalias industriais, combinando dados de detecção de falhas, segurança cibernética IoT e manutenção preditiva para implantação de IA na borda. || Enriquecimento PP-19 Automacao_Controle_Digital (2026-09-15/17): Dataset Hugging Face em JSONL/text generation, com arquivos para falhas industriais, anomalias Edge-IIoT e manutenção preditiva; viewer indica cerca de 11,9 mil linhas no split train; licença Apache-2.0. [Achado: Não confundir com o modelo phi3-industrial-anomaly.]
+Conjunto de dados unificado de detecção de anomalias industriais, combinando dados de detecção de falhas, segurança cibernética IoT e manutenção preditiva para implantação de IA na borda. — Dataset Hugging Face em JSONL/text generation, com arquivos para falhas industriais, anomalias Edge-IIoT e manutenção preditiva; viewer indica cerca de 11,9 mil linhas no split train; licença Apache-2.0. [Ressalva: Não confundir com o modelo phi3-industrial-anomaly.]
 
 ## IIoT Edge Computing Dataset (Kaggle, ziya07)
 Frente: IIoT, Edge & Digital Twin | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: CC0: Public Domain | Link: https://www.kaggle.com/datasets/ziya07/iiot-edge-computing-dataset
-Dados de computação de borda (edge) em ambiente IIoT || Enriquecimento PP-19 Automacao_Controle_Digital (2026-09-15/17): Inclui temperatura, pressão, vibração, latência de rede, tempo de processamento, saída de fuzzy PID, status de manutenção e Predicted_Failure; a descrição também menciona NASA CMAPSS/RUL, sugerindo possível mistura conceitual. [Achado: Conteúdo e escopo precisam ser tratados com cautela.]
+Dados de computação de borda (edge) em ambiente IIoT — Inclui temperatura, pressão, vibração, latência de rede, tempo de processamento, saída de fuzzy PID, status de manutenção e Predicted_Failure; a descrição também menciona NASA CMAPSS/RUL, sugerindo possível mistura conceitual. [Ressalva: Conteúdo e escopo precisam ser tratados com cautela.]
 
 ## NASA Prognostics Data Repository
 Frente: Fundamentos de Confiabilidade | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: Aberto | Link: https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/
@@ -502,7 +502,7 @@ Dados de referência estendidos do processo Tennessee Eastman (TEP) pra detecç�
 
 ## NAB — Numenta Anomaly Benchmark
 Frente: RUL & Diagnóstico com IA | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: MIT, confirmado literalmente em múltiplos arquivos-fonte do próprio repositório (headers de copyright + setup.py) | Link: https://github.com/numenta/NAB
-Benchmark de referência para detecção de anomalia em série temporal, uso industrial amplo || Enriquecimento PP-19 Automacao_Controle_Digital (2026-09-15/17): NAB v1.1 contém mais de 50 séries rotuladas, reais e artificiais, além de labels, scripts, resultados, configuração e scoring para detecção online/streaming; licença MIT. [Achado: Não é benchmark especificamente industrial.]
+Benchmark de referência para detecção de anomalia em série temporal, uso industrial amplo — NAB v1.1 contém mais de 50 séries rotuladas, reais e artificiais, além de labels, scripts, resultados, configuração e scoring para detecção online/streaming; licença MIT. [Ressalva: Não é benchmark especificamente industrial.]
 
 ## Degradation Measurement of Robot Arm Position Accuracy (NIST)
 Frente: Fundamentos de Confiabilidade | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: Domínio Público (US Gov, NIST) — data.gov declara 'Public: This dataset is intended for public access and use'; DOI oficial 10.18434/M31962 em data.nist.gov | Link: https://www.nist.gov/el/intelligent-systems-division-73500/degradation-measurement-robot-arm-position-accuracy
@@ -510,7 +510,7 @@ Dados de degradação de precisão posicional de braço robótico (Universal Rob
 
 ## X-IMS - Run-to-Failure Dataset for Tennessee Eastman Process (TEP)
 Frente: RUL & Diagnóstico com IA | Status: Verificada uma vez | Risco legal: ambíguo | Licença: NAO ENCONTRADO na página do dataset | Link: https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi%3A10.57745%2F1KATN7
-Pacote de replicação do projeto X-IMS para construção de health indicators e prognóstico no Tennessee Eastman Process; versão 1.0, ZIP de aproximadamente 2,5 GB. [Achado: É simulado e voltado a condition monitoring/prognostics.]
+Pacote de replicação do projeto X-IMS para construção de health indicators e prognóstico no Tennessee Eastman Process; versão 1.0, ZIP de aproximadamente 2,5 GB. [Ressalva: É simulado e voltado a condition monitoring/prognostics.]
 
 ## Bearing 6213 Norm/OR Dataset
 Frente: RUL & Diagnóstico com IA | Status: Verificada uma vez | Risco legal: ambíguo | Licença: Provável CC BY 4.0 (licença padrão da plataforma Mendeley Data para datasets publicados) — NÃO confirmado literalmente nesta página específica; autor pode ter trocado a licença padrão no submission, e a página bloqueia fetch direto (bot detection) pra verificação literal | Link: https://data.mendeley.com/datasets/fbf6y8m4mv/1
