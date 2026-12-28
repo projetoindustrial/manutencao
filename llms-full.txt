@@ -6,9 +6,9 @@
 - [Frentes de estudo](https://projetoindustrial.github.io/manutencao/frentes/)
 - [Fundamentos de Confiabilidade](https://projetoindustrial.github.io/manutencao/frentes/fundamentos.html)
 - [Sensoriamento & Dados de Campo](https://projetoindustrial.github.io/manutencao/frentes/sensoriamento.html)
-- [RUL & Diagnóstico com IA](https://projetoindustrial.github.io/manutencao/frentes/rul_ia.html)
+- [Vida útil e diagnóstico](https://projetoindustrial.github.io/manutencao/frentes/rul_ia.html)
 - [IIoT, Edge & Digital Twin](https://projetoindustrial.github.io/manutencao/frentes/iiot_twin.html)
-- [IA Generativa aplicada](https://projetoindustrial.github.io/manutencao/frentes/ia_generativa.html)
+- [Texto e relatórios](https://projetoindustrial.github.io/manutencao/frentes/ia_generativa.html)
 - [Gestão da Manutenção](https://projetoindustrial.github.io/manutencao/frentes/gestao.html)
 - [Monitoramento de Equipamento](https://projetoindustrial.github.io/manutencao/frentes/equipamento.html)
 - [Portais & Curadorias](https://projetoindustrial.github.io/manutencao/frentes/portais.html)
@@ -25,7 +25,7 @@ Licença e risco legal são resumo próprio; confirme na fonte. Dados gerados em
 # Todas as fontes
 
 ## OREDA (Offshore Reliability Data)
-Frente: RUL & Diagnóstico com IA | Status: Confirmada em duas verificações independentes | Risco legal: bloqueado | Licença: Paga | Link: https://oreda.com/
+Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações independentes | Risco legal: bloqueado | Licença: Paga | Link: https://oreda.com/
 Dados de confiabilidade offshore e onshore | Múltiplos equipamentos (20,500+ topside, 3,100+ subsea) | Taxas de falha, modos de falha, causas, efeitos, manutenção
 
 ## UK HSE RR1186 - Failure rates pipelines
@@ -33,7 +33,7 @@ Frente: Fundamentos de Confiabilidade | Status: Verificada uma vez | Risco legal
 Metodologia e taxas de falha de tubulações acima do solo
 
 ## causRCA - Real-World Dataset for Causal Discovery and Root Cause Analysis in Machinery
-Frente: RUL & Diagnóstico com IA | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: Apache-2.0 | Link: https://doi.org/10.5281/zenodo.15876410
+Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: Apache-2.0 | Link: https://doi.org/10.5281/zenodo.15876410
 Registros de falhas industriais | Múltiplos equipamentos | Modo de falha, tempo de falha, consequência
 
 ## FAN-COIL-I Vibration Dataset
@@ -41,7 +41,7 @@ Frente: Sensoriamento & Dados de Campo | Status: Confirmada em duas verificaçõ
 Vibração de motor Fan Coil em operação real (2 semanas) | Motor Fan Coil (ambiente corporativo real) | Vibração (frente e traseira, 32 kHz sampling)
 
 ## Genesis Demonstrator Data for Machine Learning (inIT-OWL)
-Frente: RUL & Diagnóstico com IA | Status: Confirmada em duas verificações independentes | Risco legal: restrito | Licença: CC BY-NC-SA 4.0 — declarado na página Kaggle (uso não-comercial obrigatório) | Link: https://www.kaggle.com/datasets/inIT-OWL/genesis-demonstrator-data-for-machine-learning
+Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações independentes | Risco legal: restrito | Licença: CC BY-NC-SA 4.0 — declarado na página Kaggle (uso não-comercial obrigatório) | Link: https://www.kaggle.com/datasets/inIT-OWL/genesis-demonstrator-data-for-machine-learning
 Dados de sistema ciber-físico (CPS) de demonstrador industrial (inIT-OWL) pra detecção de anomalia — múltiplos sensores em ciclo de operação real
 
 ## ReliabilityCalc
@@ -53,11 +53,11 @@ Frente: Sensoriamento & Dados de Campo | Status: Confirmada, mas com restrição
 Leituras de rede de sensores (temperatura, umidade, luz, voltagem) | 54 sensores no Intel Berkeley Research Lab | Temperatura, umidade, luz, voltagem, localização no mapa do lab
 
 ## AI4I 2020 Predictive Maintenance Dataset
-Frente: RUL & Diagnóstico com IA | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: CC BY 4.0 | Link: https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset
+Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: CC BY 4.0 | Link: https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset
 Classificação de falhas em máquinas industriais (sintético) | Máquina genérica industrial | Tipo de produto, temperatura do ar, temperatura do processo, velocidade de rotação, torque, desgaste da ferramenta, target (falha), tipo de falha
 
 ## XJTU-SY Bearing Datasets
-Frente: RUL & Diagnóstico com IA | Status: Confirmada, mas com restrição de licença | Risco legal: ambíguo | Licença: não verificado | Link: https://github.com/WangBiaoXJTU/xjtu-sy-bearing-datasets
+Frente: Vida útil e diagnóstico | Status: Confirmada, mas com restrição de licença | Risco legal: ambíguo | Licença: não verificado | Link: https://github.com/WangBiaoXJTU/xjtu-sy-bearing-datasets
 Datasets de Remaining Useful Life | Múltiplos equipamentos | Vida útil remanescente, condição atual
 
 ## Two-Phase Flow in Horizontal Pipe (Unicamp)
@@ -73,7 +73,7 @@ Frente: Fundamentos de Confiabilidade | Status: Confirmada em duas verificaçõe
 Taxas de falha de equipamento estático/rotativo em O&G; MTBF, modos de falha (300+ instalações, 18mil+ equipamentos).
 
 ## Plant Fault Detection Dataset (70 Industrial Sites)
-Frente: RUL & Diagnóstico com IA | Status: Confirmada, mas com restrição de licença | Risco legal: ambíguo | Licença: Aberto | Link: https://phmsociety.org/conference/annual-conference-of-the-phm-society/annual-conference-of-the-prognostics-and-health-management-society-2015/phm-data-challenge-3/
+Frente: Vida útil e diagnóstico | Status: Confirmada, mas com restrição de licença | Risco legal: ambíguo | Licença: Aberto | Link: https://phmsociety.org/conference/annual-conference-of-the-phm-society/annual-conference-of-the-prognostics-and-health-management-society-2015/phm-data-challenge-3/
 Dados de falhas de 70 instalações industriais | Múltiplos equipamentos industriais | 212 data files, múltiplos formatos CSV (raw, selected, sampled)
 
 ## Sensor-Based Environmental Monitoring Dataset
@@ -93,7 +93,7 @@ Frente: Fundamentos de Confiabilidade | Status: Confirmada em duas verificaçõe
 Base/metodologia de confiabilidade de equipamentos de processo, alinhada à ISO 14224.
 
 ## Additional TEP Data for Anomaly Detection Evaluation
-Frente: RUL & Diagnóstico com IA | Status: Confirmada, mas com restrição de licença | Risco legal: ambíguo | Licença: Aberto | Link: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/6C3JR1
+Frente: Vida útil e diagnóstico | Status: Confirmada, mas com restrição de licença | Risco legal: ambíguo | Licença: Aberto | Link: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/6C3JR1
 Extensão do TEP para avaliação de anomaly detection | Tennessee Eastman Process | 55 colunas (mesmas do TEP original)
 
 ## PRONTO Heterogeneous Benchmark Dataset
@@ -125,11 +125,11 @@ Frente: Sensoriamento & Dados de Campo | Status: Confirmada em duas verificaçõ
 Datasets de pressão | Múltiplos equipamentos | Pressão, pressão diferencial
 
 ## One Year Industrial Component Degradation (Cutting Blade / Vega Shrink-wrapper)
-Frente: RUL & Diagnóstico com IA | Status: Confirmada em duas verificações independentes | Risco legal: restrito | Licença: CC BY-SA 3.0 — declarado na página Kaggle | Link: https://www.kaggle.com/datasets/inIT-OWL/one-year-industrial-component-degradation
+Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações independentes | Risco legal: restrito | Licença: CC BY-SA 3.0 — declarado na página Kaggle | Link: https://www.kaggle.com/datasets/inIT-OWL/one-year-industrial-component-degradation
 Um ano de dados de degradação de componente industrial real (lâmina de corte de uma embaladora shrink-wrap Vega) — sensores de vibração/corrente ao longo de ciclo completo de vida útil
 
 ## Rare Event Classification in Multivariate Time Series — Pulp and Paper Dataset (Ranjan et al. 2018)
-Frente: RUL & Diagnóstico com IA | Status: Confirmada em duas verificações independentes | Risco legal: restrito | Licença: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International — lido literalmente na Seção 8 (LICENSE) do paper arXiv:1809.10717: 'users can share... cannot be used for any commercial purposes... distribute any additions...' | Link: https://arxiv.org/abs/1809.10717
+Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações independentes | Risco legal: restrito | Licença: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International — lido literalmente na Seção 8 (LICENSE) do paper arXiv:1809.10717: 'users can share... cannot be used for any commercial purposes... distribute any additions...' | Link: https://arxiv.org/abs/1809.10717
 Dataset real de planta de papel e celulose pra classificação de evento raro (paper break) em série temporal multivariada — ~19k observações, sensores de processo contínuo
 
 ## UMFDD - Universal Machinery Fault Diagnosis Dataset
@@ -137,7 +137,7 @@ Frente: Portais & Curadorias | Status: Ambígua: não foi possível decidir se a
 Repositório multi-sensor normalizado para fault diagnosis cross-domain | Integra CWRU, UOEMD, UORED, HUST, IM-VACD, gearbox multi-mode | Vibração (m/s² → m/s), acústico (V → Pa → particle velocity), corrente, temperatura
 
 ## APS Failure at Scania Trucks (UCI / IDA 2016)
-Frente: RUL & Diagnóstico com IA | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: CC BY 4.0 — padrão da plataforma UCI Machine Learning Repository | Link: https://archive.ics.uci.edu/dataset/421/aps+failure+at+scania+trucks
+Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: CC BY 4.0 — padrão da plataforma UCI Machine Learning Repository | Link: https://archive.ics.uci.edu/dataset/421/aps+failure+at+scania+trucks
 Dataset de diagnóstico de falha do sistema de ar comprimido (APS) de caminhões Scania, usado no desafio IDA 2016 — classificação binária custo-sensível (falso negativo custa 500x mais que falso positivo)
 
 ## Energy Institute (Heat Exchangers)
@@ -145,7 +145,7 @@ Frente: Fundamentos de Confiabilidade | Status: Verificada uma vez | Risco legal
 Incidentes e taxas de falha de trocadores de calor
 
 ## SECOM - Semiconductor Manufacturing Process Data
-Frente: RUL & Diagnóstico com IA | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: Aberto | Link: https://archive.ics.uci.edu/ml/datasets/SECOM
+Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: Aberto | Link: https://archive.ics.uci.edu/ml/datasets/SECOM
 Dados de manufatura de semicondutores para quality prediction | Processo de fabricação de semicondutores | 590 features de sensores, pass/fail label
 
 ## NREL Wind Turbine Gearbox Vibration Benchmark
@@ -229,7 +229,7 @@ Frente: Fundamentos de Confiabilidade | Status: Confirmada em duas verificaçõe
 Banco de dados de taxas de falha para componentes elétricos, mecânicos e sensores
 
 ## ALPI — Alarm Logs in Packaging Industry
-Frente: RUL & Diagnóstico com IA | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: CC BY — regra de plataforma do IEEE DataPort, confirmada em múltiplas páginas oficiais IEEE: 'Datasets on IEEE DataPort are made available under Creative Commons Attribution (CC-BY) licenses which require attribution' | Link: https://ieee-dataport.org/open-access/alarm-logs-packaging-industry-alpi
+Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: CC BY — regra de plataforma do IEEE DataPort, confirmada em múltiplas páginas oficiais IEEE: 'Datasets on IEEE DataPort are made available under Creative Commons Attribution (CC-BY) licenses which require attribution' | Link: https://ieee-dataport.org/open-access/alarm-logs-packaging-industry-alpi
 Logs de alarme de 20 máquinas de embalagem industrial (2019-2020), 154 códigos de alarme distintos — previsão de próximo alarme / manutenção preditiva por eventos
 
 ## Current Signature Dataset - Three-Phase Induction Motor
@@ -269,27 +269,27 @@ Frente: Sensoriamento & Dados de Campo | Status: Confirmada em duas verificaçõ
 Datasets de vazão | Múltiplos equipamentos | Vazão massica, volumétrica
 
 ## NoBOOM — Chemical Process Datasets for Industrial Anomaly Detection
-Frente: RUL & Diagnóstico com IA | Status: Confirmada em duas verificações independentes | Risco legal: restrito | Licença: CC-BY-SA 4.0 — confirmado por citação literal do paper oficial NeurIPS 2025 (via OpenReview, Perplexity 2026-08-30: "The NoBOOM dataset itself is released under the CC-BY-SA 4.0 license, which is clearly specified on the dataset page") + achado independente anterior via GitHub/paper que também leu CC-BY-SA 4.0. A leitura divergente 'CC BY 4.0' (LOTE_E, via suposto fetch direto do Kaggle) é descartada por vir de um método já sinalizado como pouco confiável neste protocolo. | Link: https://www.kaggle.com/datasets/faebs94/noboom-anomaly-detection-in-chemical-processes
+Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações independentes | Risco legal: restrito | Licença: CC-BY-SA 4.0 — confirmado por citação literal do paper oficial NeurIPS 2025 (via OpenReview, Perplexity 2026-08-30: "The NoBOOM dataset itself is released under the CC-BY-SA 4.0 license, which is clearly specified on the dataset page") + achado independente anterior via GitHub/paper que também leu CC-BY-SA 4.0. A leitura divergente 'CC BY 4.0' (LOTE_E, via suposto fetch direto do Kaggle) é descartada por vir de um método já sinalizado como pouco confiável neste protocolo. | Link: https://www.kaggle.com/datasets/faebs94/noboom-anomaly-detection-in-chemical-processes
 Primeira coleção de datasets de anomaly detection em dados reais de processo químico: dados rotulados de um processo em operação real na BASF SE + vários processos químicos em plantas laboratoriais/piloto, com informação detalhada de configuração de planta e rótulos de anomalia.
 
 ## PHM Data Challenge 2022 — Rock Drill Fault Classification (Epiroc/Linköping Univ.)
-Frente: RUL & Diagnóstico com IA | Status: Verificada uma vez | Risco legal: ambíguo | Licença: CC BY 3.0 US — confirmado por fetch direto do PDF oficial 'PHM2022_Data_Challenge_Description.pdf' (Perplexity, 2026-08-30), reproduzindo o mesmo texto literal já citado pela leitura anterior (LOTE_E) da mesma fonte primária. | Link: https://data.phmsociety.org/2022-phm-conference-data-challenge/
+Frente: Vida útil e diagnóstico | Status: Verificada uma vez | Risco legal: ambíguo | Licença: CC BY 3.0 US — confirmado por fetch direto do PDF oficial 'PHM2022_Data_Challenge_Description.pdf' (Perplexity, 2026-08-30), reproduzindo o mesmo texto literal já citado pela leitura anterior (LOTE_E) da mesma fonte primária. | Link: https://data.phmsociety.org/2022-phm-conference-data-challenge/
 Classificação de falhas em perfuratriz hidráulica (rock drill) sob diferentes configurações individuais; dados de sensor de pressão a 50kHz, 5 configurações de treino + configurações cegas de teste/validação.
 
 ## FEMTO-ST Bearing Dataset for RUL Prediction
-Frente: RUL & Diagnóstico com IA | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: "License: MIT" (dataset card + README, Hugging Face) | Link: https://huggingface.co/datasets/amgharr/femto-st_dataset
+Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: "License: MIT" (dataset card + README, Hugging Face) | Link: https://huggingface.co/datasets/amgharr/femto-st_dataset
 Dataset de rolamentos (bearings) do instituto FEMTO-ST, reempacotado para predição de RUL (Remaining Useful Life), com arquivos parquet e viewer no Hugging Face.
 
 ## IMS Bearings Dataset (NASA Open Data Portal / PCoE)
-Frente: RUL & Diagnóstico com IA | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: U.S. Government Works — domínio público (usa.gov/government-works) | Link: https://data.nasa.gov/dataset/ims-bearings
+Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: U.S. Government Works — domínio público (usa.gov/government-works) | Link: https://data.nasa.gov/dataset/ims-bearings
 Dados de degradação/run-to-failure de rolamentos (vibração), referência clássica em PHM/RUL
 
 ## NASA C-MAPSS Turbofan Engine Degradation Simulation Dataset (v2 / Turbofan-2)
-Frente: RUL & Diagnóstico com IA | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: CC0: Public Domain / U.S. Government Works | Link: https://ti.arc.nasa.gov/tech/dash/groups/pcoe/prognostic-data-repository/#turbofan-2
+Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: CC0: Public Domain / U.S. Government Works | Link: https://ti.arc.nasa.gov/tech/dash/groups/pcoe/prognostic-data-repository/#turbofan-2
 Simulação de degradação de motores turbofan (dataset v2), referência em RUL/PHM
 
 ## NASA C-MAPSS Turbofan Engine Degradation Simulation Dataset (clássico / FD001-FD004)
-Frente: RUL & Diagnóstico com IA | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: CC0: Public Domain / U.S. Government Works | Link: https://ti.arc.nasa.gov/tech/dash/groups/pcoe/prognostic-data-repository/#turbofan
+Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: CC0: Public Domain / U.S. Government Works | Link: https://ti.arc.nasa.gov/tech/dash/groups/pcoe/prognostic-data-repository/#turbofan
 Dataset clássico FD001-FD004 de degradação de motores turbofan, referência mundial em RUL/PHM
 
 ## SINTEF PDS Handbook 2021/2013 (cita blog SINTEF com quote da Equinor)
@@ -305,7 +305,7 @@ Frente: Fundamentos de Confiabilidade | Status: Confirmada em duas verificaçõe
 loja online da SINTEF (sintefstore.no) — pagina de compra efetiva do PDS Data Handbook (2021), onde o documento e adquirido
 
 ## Condition Based Maintenance of Naval Propulsion Plants (UCI)
-Frente: RUL & Diagnóstico com IA | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: CC BY 4.0 | Link: https://archive.ics.uci.edu/ml/datasets/condition+based+maintenance+of+naval+propulsion+plants
+Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: CC BY 4.0 | Link: https://archive.ics.uci.edu/ml/datasets/condition+based+maintenance+of+naval+propulsion+plants
 Simulação de planta de propulsão naval (turbina a gás) pra manutenção baseada em condição — degradação de compressor e turbina
 
 ## Ultrasonic Flowmeter Diagnostics (UCI)
@@ -313,7 +313,7 @@ Frente: Sensoriamento & Dados de Campo | Status: Confirmada em duas verificaçõ
 Diagnóstico de falhas em medidor de vazão ultrassônico
 
 ## Production Plant Data for Condition Monitoring (inIT-OWL, Kaggle)
-Frente: RUL & Diagnóstico com IA | Status: Confirmada, mas com restrição de licença | Risco legal: restrito | Licença: CC BY-SA 3.0 | Link: https://www.kaggle.com/datasets/inIT-OWL/production-plant-data-for-condition-monitoring
+Frente: Vida útil e diagnóstico | Status: Confirmada, mas com restrição de licença | Risco legal: restrito | Licença: CC BY-SA 3.0 | Link: https://www.kaggle.com/datasets/inIT-OWL/production-plant-data-for-condition-monitoring
 Dados de planta de produção industrial pra monitoramento de condição (série inIT-OWL)
 
 ## Industrial Equipment Maintenance Data
@@ -329,7 +329,7 @@ Frente: Gestão da Manutenção | Status: Confirmada em duas verificações inde
 Ordens de manutenção preventiva/corretiva de frota municipal desde jan/2008
 
 ## Water Pump RUL
-Frente: RUL & Diagnóstico com IA | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: CC0: Public Domain — confirmado por 2 fontes via provenance secundária (Kaggle bloqueava fetch direto) | Link: https://www.kaggle.com/datasets/anseldsouza/water-pump-rul-predictive-maintenance
+Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: CC0: Public Domain — confirmado por 2 fontes via provenance secundária (Kaggle bloqueava fetch direto) | Link: https://www.kaggle.com/datasets/anseldsouza/water-pump-rul-predictive-maintenance
 RUL de bomba d'água, manutenção preditiva
 
 ## PARLOC 2001 (HSE, historico) + PARLOC 2020 (Energy Institute)
@@ -341,7 +341,7 @@ Frente: Gestão da Manutenção | Status: Verificada uma vez | Risco legal: amb�
 Tabela de ordens de manutenção
 
 ## RUL Dataset from Continuous Casting Machine
-Frente: RUL & Diagnóstico com IA | Status: Verificada uma vez | Risco legal: ambíguo | Licença: não lida literalmente ainda | Link: https://www.kaggle.com/datasets/yuriykatser/rul-dataset-from-continuous-casting-machine
+Frente: Vida útil e diagnóstico | Status: Verificada uma vez | Risco legal: ambíguo | Licença: não lida literalmente ainda | Link: https://www.kaggle.com/datasets/yuriykatser/rul-dataset-from-continuous-casting-machine
 RUL de máquina de lingotamento contínuo — metalurgia
 
 ## NASA Shuttle Valve Data
@@ -385,19 +385,19 @@ Frente: IIoT, Edge & Digital Twin | Status: Verificada uma vez | Risco legal: re
 Tráfego IoT/IIoT com múltiplos ataques e dispositivos
 
 ## Industrial-Instruction Dataset
-Frente: IA Generativa aplicada | Status: Verificada uma vez | Risco legal: ambíguo | Licença: A verificar | Link: https://huggingface.co/papers/Industrial-Instruction
+Frente: Texto e relatórios | Status: Verificada uma vez | Risco legal: ambíguo | Licença: A verificar | Link: https://huggingface.co/papers/Industrial-Instruction
 Datasets QA abertos de 906 documentos técnicos da Panasonic
 
 ## Industrial Fault Codes Dataset
-Frente: IA Generativa aplicada | Status: Verificada uma vez | Risco legal: restrito | Licença: CC BY-NC 4.0 | Link: https://huggingface.co/datasets/avneetsingla/industrial-fault-codes-sample
+Frente: Texto e relatórios | Status: Verificada uma vez | Risco legal: restrito | Licença: CC BY-NC 4.0 | Link: https://huggingface.co/datasets/avneetsingla/industrial-fault-codes-sample
 70000+ códigos de falha com descrições e ações de reparo de 82+ fabricantes
 
 ## Robot Instructions Dataset
-Frente: IA Generativa aplicada | Status: Verificada uma vez | Risco legal: ambíguo | Licença: A verificar | Link: https://huggingface.co/datasets/milistu/robot-instructions
+Frente: Texto e relatórios | Status: Verificada uma vez | Risco legal: ambíguo | Licença: A verificar | Link: https://huggingface.co/datasets/milistu/robot-instructions
 Dataset para fine-tuning de LLMs em instruções para robôs industriais — Exemplos em Parquet/JSONL em inglês, com comando humano e saída representando chamadas de funções robóticas; aproximadamente 986 exemplos, gerados com GPT-3.5-Turbo-1106. [Ressalva: Saídas podem estar serializadas como string/lista.]
 
 ## Industrial MRO Metadata
-Frente: IA Generativa aplicada | Status: Verificada uma vez | Risco legal: uso livre | Licença: CC BY 4.0 / OK condicionado | Link: https://sourceforge.net/projects/qte-technologies-industrial/files/
+Frente: Texto e relatórios | Status: Verificada uma vez | Risco legal: uso livre | Licença: CC BY 4.0 / OK condicionado | Link: https://sourceforge.net/projects/qte-technologies-industrial/files/
 Mais de 1 milhão de registros de metadados MRO
 
 ## Eclipse BaSyx — SDK Modelos & Demonstrações AAS
@@ -421,27 +421,27 @@ Frente: IIoT, Edge & Digital Twin | Status: Verificada uma vez | Risco legal: re
 Modelos semânticos aprovados indústria; esqueleto oficial usado dentro de AAS
 
 ## IBM TechQA — Documentação Técnica Real Q&A
-Frente: IA Generativa aplicada | Status: Verificada uma vez | Risco legal: restrito | Licença: Artigo: CC-BY-4.0; Dados: uso acadêmico livre comercial/redistribuição exige consulta IBM — Apache-2.0 confirmado variantes | Link: https://arxiv.org/pdf/1911.02984;https://huggingface.co/datasets/ibm/TechQA;https://ibm.biz/TechQA
+Frente: Texto e relatórios | Status: Verificada uma vez | Risco legal: restrito | Licença: Artigo: CC-BY-4.0; Dados: uso acadêmico livre comercial/redistribuição exige consulta IBM — Apache-2.0 confirmado variantes | Link: https://arxiv.org/pdf/1911.02984;https://huggingface.co/datasets/ibm/TechQA;https://ibm.biz/TechQA
 1396 pares Q&A anotados manualmente baseados exclusivamente ~810 mil Technotes reais — 1.396 pares QA anotados manualmente, derivados de aproximadamente 810 mil Technotes/documentos técnicos IBM; três URLs representam o mesmo registro composto. [Ressalva: Não é especificamente industrial.]
 
 ## MRO-QA / Industrial Maintenance Instruction Tuning
-Frente: IA Generativa aplicada | Status: Verificada uma vez | Risco legal: restrito | Licença: Maioria: CC-BY-4.0 ou MIT — cada conjunto mantém licença própria | Link: https://paperswithcode.com/datasets?q=maintenance+qa;https://huggingface.co/datasets/search?q=industrial+maintenance
+Frente: Texto e relatórios | Status: Verificada uma vez | Risco legal: restrito | Licença: Maioria: CC-BY-4.0 ou MIT — cada conjunto mantém licença própria | Link: https://paperswithcode.com/datasets?q=maintenance+qa;https://huggingface.co/datasets/search?q=industrial+maintenance
 Estrutura ordens-serviço: sintoma → causa → reparo → peças — formato ideal fine-tuning/RAG || SINALIZADO 2026-09-18 (Claude/chat): URL e uma query de busca (search?q=...), nao um dataset fixo - mesmo padrao do P0-02-03. Recomenda-se desmembramento futuro em fontes especificas. || DESMEMBRADO 2026-09-19 (PP-32): criado(s) filho(s) concreto(s) via parent_id: P0-02-02-A. Este ID mantido só como índice de busca geral.
 
 ## Industrial-Instruction Dataset (Parssky, Panasonic technical reports)
-Frente: IA Generativa aplicada | Status: Verificada uma vez | Risco legal: ambíguo | Licença: Não confirmada na página do dataset (não achada em 1 busca) — pendente 2ª verificação | Link: https://huggingface.co/datasets/Parssky/industrial-instruction-dataset
+Frente: Texto e relatórios | Status: Verificada uma vez | Risco legal: ambíguo | Licença: Não confirmada na página do dataset (não achada em 1 busca) — pendente 2ª verificação | Link: https://huggingface.co/datasets/Parssky/industrial-instruction-dataset
 Dataset de instruction-tuning/QA construído a partir de 906 manuais técnicos reais da Panasonic (7.525 páginas) — 2 versões geradas por Qwen3-30B e Claude-Opus-4.6, pipeline e modelos também públicos (DOI 10.57967/hf/10098)
 
 ## Industrial Multimodal Datasets (P&ID + Diagramas + Texto)
-Frente: IA Generativa aplicada | Status: Verificada uma vez | Risco legal: ambíguo | Licença: Variável: conjuntos públicos usam CC mas frequentemente extraídos manuais proprietários com permissão limitada | Link: https://paperswithcode.com/task/industrial-document-understanding;https://huggingface.co/datasets/search?q=p&id
+Frente: Texto e relatórios | Status: Verificada uma vez | Risco legal: ambíguo | Licença: Variável: conjuntos públicos usam CC mas frequentemente extraídos manuais proprietários com permissão limitada | Link: https://paperswithcode.com/task/industrial-document-understanding;https://huggingface.co/datasets/search?q=p&id
 Diagramas de processo fluxogramas combinados com legendas/anotações; resolve limites só-texto — A URL reúne recursos de P&ID, símbolos, textos, gráficos, QA e reconstrução de diagramas; exemplos encontrados incluem datasets de P&ID, PID2Graph, PIDQA e conjuntos sintéticos YOLO. [Ressalva: Não é um dataset único; deve ser desmembrado.] — [QC PP-25] Confirmado: registro não é um dataset único, é um ponto de busca/agregador (paperswithcode + HuggingFace search). Desmembrado em 2 fontes reais e específicas: [[P0-02-03-A]] PID2Graph e [[P0-02-03-B]] PIDQA. Manter este ID só como índice de busca geral pra outros datasets P&ID ainda não catalogados individualmente; reclassificar tipo_fonte.
 
 ## PID2Graph (P&ID graph digitization benchmark)
-Frente: IA Generativa aplicada | Status: Verificada uma vez | Risco legal: uso livre | Licença: CC BY-SA 4.0 (registro Zenodo 14803338, DLR): exige atribuição e compartilhamento pela mesma licença. As plantas reais vêm do OPEN100 (Energy Impact Center), cuja licença o registro não detalha. Arquivo único de 9,3 GB. Artigo: arXiv:2411.13929. | Link: https://zenodo.org/records/14803338
+Frente: Texto e relatórios | Status: Verificada uma vez | Risco legal: uso livre | Licença: CC BY-SA 4.0 (registro Zenodo 14803338, DLR): exige atribuição e compartilhamento pela mesma licença. As plantas reais vêm do OPEN100 (Energy Impact Center), cuja licença o registro não detalha. Arquivo único de 9,3 GB. Artigo: arXiv:2411.13929. | Link: https://zenodo.org/records/14803338
 Stürmer, Graumann & Koch, 'From Engineering Diagrams to Graphs: Digitizing P&IDs with Transformers' (IEEE DSAA 2025, arXiv:2411.13929). Primeiro benchmark P&ID publicamente acessível com ground truth em nível de grafo (símbolos + conexões). Base real-world OPEN100 (12 imagens de planta nuclear), 57-210 componentes e 28-118 arestas por imagem após colapso de conectores; inclui também subset sintético pra treino.
 
 ## PIDQA (P&ID Question-Answering dataset)
-Frente: IA Generativa aplicada | Status: Verificada uma vez | Risco legal: uso livre | Licença: CC0 1.0 (LICENSE do repositório mgupta70/PIDQA) para os 64.000 pares pergunta-resposta. As imagens P&ID usadas vêm do Dataset-P&ID (Paliwal et al.), que tem licença própria (CC BY-SA 4.0, segundo o registro do PID2Graph). Artigo: doi 10.3390/MAKE7020039. | Link: https://github.com/mgupta70/PIDQA
+Frente: Texto e relatórios | Status: Verificada uma vez | Risco legal: uso livre | Licença: CC0 1.0 (LICENSE do repositório mgupta70/PIDQA) para os 64.000 pares pergunta-resposta. As imagens P&ID usadas vêm do Dataset-P&ID (Paliwal et al.), que tem licença própria (CC BY-SA 4.0, segundo o registro do PID2Graph). Artigo: doi 10.3390/MAKE7020039. | Link: https://github.com/mgupta70/PIDQA
 Dataset PIDQA (Machine Learning and Knowledge Extraction, DOI 10.3390/MAKE7020039): 64.000 pares pergunta-resposta sobre P&IDs em 4 categorias (contagem simples, contagem espacial, conexões espaciais, perguntas baseadas em valor). Constrói grafo de propriedades rotuladas (LPG) a partir de imagem P&ID + LLM traduz pergunta em query Cypher.
 
 ## Edge-IIoTset — Protocolos Industriais Latência e Desempenho Edge
@@ -501,7 +501,7 @@ Frente: Fundamentos de Confiabilidade | Status: Confirmada em duas verificaçõe
 Dados de referência estendidos do processo Tennessee Eastman (TEP) pra detecção de falha e sistemas de suporte à decisão — reamostragem/extensão do TEP clássico com foco em domain adaptation
 
 ## NAB — Numenta Anomaly Benchmark
-Frente: RUL & Diagnóstico com IA | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: MIT, confirmado literalmente em múltiplos arquivos-fonte do próprio repositório (headers de copyright + setup.py) | Link: https://github.com/numenta/NAB
+Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: MIT, confirmado literalmente em múltiplos arquivos-fonte do próprio repositório (headers de copyright + setup.py) | Link: https://github.com/numenta/NAB
 Benchmark de referência para detecção de anomalia em série temporal, uso industrial amplo — NAB v1.1 contém mais de 50 séries rotuladas, reais e artificiais, além de labels, scripts, resultados, configuração e scoring para detecção online/streaming; licença MIT. [Ressalva: Não é benchmark especificamente industrial.]
 
 ## Degradation Measurement of Robot Arm Position Accuracy (NIST)
@@ -509,47 +509,47 @@ Frente: Fundamentos de Confiabilidade | Status: Confirmada em duas verificaçõe
 Dados de degradação de precisão posicional de braço robótico (Universal Robot UR5) sob diferentes condições de temperatura/carga/velocidade — posição TCP e dados de controlador por junta
 
 ## X-IMS - Run-to-Failure Dataset for Tennessee Eastman Process (TEP)
-Frente: RUL & Diagnóstico com IA | Status: Verificada uma vez | Risco legal: ambíguo | Licença: NAO ENCONTRADO na página do dataset | Link: https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi%3A10.57745%2F1KATN7
+Frente: Vida útil e diagnóstico | Status: Verificada uma vez | Risco legal: ambíguo | Licença: NAO ENCONTRADO na página do dataset | Link: https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi%3A10.57745%2F1KATN7
 Pacote de replicação do projeto X-IMS para construção de health indicators e prognóstico no Tennessee Eastman Process; versão 1.0, ZIP de aproximadamente 2,5 GB. [Ressalva: É simulado e voltado a condition monitoring/prognostics.]
 
 ## Bearing 6213 Norm/OR Dataset
-Frente: RUL & Diagnóstico com IA | Status: Verificada uma vez | Risco legal: ambíguo | Licença: Provável CC BY 4.0 (licença padrão da plataforma Mendeley Data para datasets publicados) — NÃO confirmado literalmente nesta página específica; autor pode ter trocado a licença padrão no submission, e a página bloqueia fetch direto (bot detection) pra verificação literal | Link: https://data.mendeley.com/datasets/fbf6y8m4mv/1
+Frente: Vida útil e diagnóstico | Status: Verificada uma vez | Risco legal: ambíguo | Licença: Provável CC BY 4.0 (licença padrão da plataforma Mendeley Data para datasets publicados) — NÃO confirmado literalmente nesta página específica; autor pode ter trocado a licença padrão no submission, e a página bloqueia fetch direto (bot detection) pra verificação literal | Link: https://data.mendeley.com/datasets/fbf6y8m4mv/1
 Detecção de anomalia em rolamento 6213
 
 ## Vibração de rolamento sob velocidade de eixo constante
-Frente: RUL & Diagnóstico com IA | Status: Verificada uma vez | Risco legal: ambíguo | Licença: Provável CC BY 4.0 (licença padrão da plataforma Mendeley Data para datasets publicados) — NÃO confirmado literalmente nesta página específica; autor pode ter trocado a licença padrão no submission, e a página bloqueia fetch direto (bot detection) pra verificação literal | Link: https://data.mendeley.com/datasets/ryg9rrkgv8/1
+Frente: Vida útil e diagnóstico | Status: Verificada uma vez | Risco legal: ambíguo | Licença: Provável CC BY 4.0 (licença padrão da plataforma Mendeley Data para datasets publicados) — NÃO confirmado literalmente nesta página específica; autor pode ter trocado a licença padrão no submission, e a página bloqueia fetch direto (bot detection) pra verificação literal | Link: https://data.mendeley.com/datasets/ryg9rrkgv8/1
 Par do dataset acima, velocidade constante
 
 ## Vibração de rolamento sob velocidade de eixo moderadamente variável
-Frente: RUL & Diagnóstico com IA | Status: Verificada uma vez | Risco legal: ambíguo | Licença: Provável CC BY 4.0 (licença padrão da plataforma Mendeley Data para datasets publicados) — NÃO confirmado literalmente nesta página específica; autor pode ter trocado a licença padrão no submission, e a página bloqueia fetch direto (bot detection) pra verificação literal | Link: https://data.mendeley.com/datasets/j66x27t229/1
+Frente: Vida útil e diagnóstico | Status: Verificada uma vez | Risco legal: ambíguo | Licença: Provável CC BY 4.0 (licença padrão da plataforma Mendeley Data para datasets publicados) — NÃO confirmado literalmente nesta página específica; autor pode ter trocado a licença padrão no submission, e a página bloqueia fetch direto (bot detection) pra verificação literal | Link: https://data.mendeley.com/datasets/j66x27t229/1
 Monitoramento de processo, detecção de outlier em rolamento
 
 ## Vibração de rolamentos sob condições de velocidade amplamente variável
-Frente: RUL & Diagnóstico com IA | Status: Verificada uma vez | Risco legal: ambíguo | Licença: Provável CC BY 4.0 (licença padrão da plataforma Mendeley Data para datasets publicados) — NÃO confirmado literalmente nesta página específica; autor pode ter trocado a licença padrão no submission, e a página bloqueia fetch direto (bot detection) pra verificação literal | Link: https://data.mendeley.com/datasets/6k6fbzc6vv/1
+Frente: Vida útil e diagnóstico | Status: Verificada uma vez | Risco legal: ambíguo | Licença: Provável CC BY 4.0 (licença padrão da plataforma Mendeley Data para datasets publicados) — NÃO confirmado literalmente nesta página específica; autor pode ter trocado a licença padrão no submission, e a página bloqueia fetch direto (bot detection) pra verificação literal | Link: https://data.mendeley.com/datasets/6k6fbzc6vv/1
 Monitoramento de processo, rolamento
 
 ## XJTU-SY Bearing Dataset
-Frente: RUL & Diagnóstico com IA | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: Aberto | Link: https://www.indatlas.com/benchmarks/xjtu-sy-bearing-dataset/
+Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: Aberto | Link: https://www.indatlas.com/benchmarks/xjtu-sy-bearing-dataset/
 Ensaios acelerados até falha | Rolamentos (15 unidades) | Vibração em dois eixos, temperatura
 
 ## CWRU Bearing Data
-Frente: RUL & Diagnóstico com IA | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: Aberto | Link: https://engineering.case.edu/bearingdatacenter
+Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: Aberto | Link: https://engineering.case.edu/bearingdatacenter
 Benchmark clássico de falhas | Rolamentos de motor de indução | Vibração, velocidade, carga
 
 ## Paderborn University Bearing Dataset
-Frente: RUL & Diagnóstico com IA | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: Aberto | Link: https://mb.uni-paderborn.de/kat/forschung/datacenter/bearing-datacenter/
+Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: Aberto | Link: https://mb.uni-paderborn.de/kat/forschung/datacenter/bearing-datacenter/
 Falhas artificiais e naturais | Rolamentos | Vibração, corrente do motor
 
 ## MAFAULDA
-Frente: RUL & Diagnóstico com IA | Status: Confirmada, mas com restrição de licença | Risco legal: ambíguo | Licença: Aberto | Link: https://www02.smt.ufrj.br/~offshore/mfs/page_01.html
+Frente: Vida útil e diagnóstico | Status: Confirmada, mas com restrição de licença | Risco legal: ambíguo | Licença: Aberto | Link: https://www02.smt.ufrj.br/~offshore/mfs/page_01.html
 Banco de falhas de máquinas (UFRJ) | Rolamentos, desbalanceamento, desalinhamento | Vibração, áudio
 
 ## UNSW Bearing Dataset
-Frente: RUL & Diagnóstico com IA | Status: Ambígua: não foi possível decidir se a licença permite o uso | Risco legal: ambíguo | Licença: Aberto | Link: https://data.mendeley.com/
+Frente: Vida útil e diagnóstico | Status: Ambígua: não foi possível decidir se a licença permite o uso | Risco legal: ambíguo | Licença: Aberto | Link: https://data.mendeley.com/
 Prognóstico em condições reais | Rolamentos | Vibração, temperatura
 
 ## Awesome Bearing Datasets (Curadoria)
-Frente: RUL & Diagnóstico com IA | Status: Confirmada em duas verificações independentes | Risco legal: ambíguo | Licença: Aberto | Link: https://github.com/VictorBauler/awesome-bearing-dataset
+Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações independentes | Risco legal: ambíguo | Licença: Aberto | Link: https://github.com/VictorBauler/awesome-bearing-dataset
 Curadoria de datasets de rolamentos | Rolamentos e máquinas rotativas | Links e metadados
 
 ## DOE Gearbox Fault Diagnosis Data
@@ -573,81 +573,81 @@ Frente: Fundamentos de Confiabilidade | Status: Confirmada, mas com restrição 
 Dano por spall em dentes de engrenagem | Spur gear (28 teeth), gearbox 1:1 | Vibração axial+radial (102.4 kHz), torque, velocidade, temperatura, CIs (FM4, NA4, M6a, ALR), imagens dos dentes
 
 ## KAIST Bearing Datasets (Run-to-Failure)
-Frente: RUL & Diagnóstico com IA | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: Aberto | Link: https://data.mendeley.com/datasets/j8d8pfkvj2/4
+Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: Aberto | Link: https://data.mendeley.com/datasets/j8d8pfkvj2/4
 Run-to-failure de rolamentos com velocidade variável | Rolamentos de esferas de sulco profundo | Vibração (x/y eixos, 2 sensores), corrente do motor (3 fases), velocidade de rotação (RPM)
 
 ## KAIST AC Motor Testbed (Multi-fault)
-Frente: RUL & Diagnóstico com IA | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: Aberto | Link: https://data.mendeley.com/datasets/9r82jppsn7/1
+Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: Aberto | Link: https://data.mendeley.com/datasets/9r82jppsn7/1
 Falhas múltiplas em motor de indução | Motores de 1, 3, 5, 7.5 HP + rolamentos | Corrente 3-fase (100 kHz), vibração z-axis (25.6 kHz), torque (25.6 kHz), RPM
 
 ## Paderborn University Bearing Dataset (KAt DataCenter)
-Frente: RUL & Diagnóstico com IA | Status: Confirmada em duas verificações independentes | Risco legal: restrito | Licença: CC BY-NC 4.0 | Link: https://mb.uni-paderborn.de/kat/forschung/bearing-datacenter/data-sets-and-download
+Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações independentes | Risco legal: restrito | Licença: CC BY-NC 4.0 | Link: https://mb.uni-paderborn.de/kat/forschung/bearing-datacenter/data-sets-and-download
 Diagnóstico de falhas em rolamentos - corrente + vibração | Rolamentos 6203 (32 estados: 6 saudáveis + 26 danificados) | Corrente do motor (2 fases), vibração, velocidade, torque, carga radial, temperatura
 
 ## UNSW Bearing Dataset (Run-to-Failure)
-Frente: RUL & Diagnóstico com IA | Status: Ambígua: não foi possível decidir se a licença permite o uso | Risco legal: ambíguo | Licença: Aberto | Link: https://data.mendeley.com/datasets/h4df4mgrfb/3
+Frente: Vida útil e diagnóstico | Status: Ambígua: não foi possível decidir se a licença permite o uso | Risco legal: ambíguo | Licença: Aberto | Link: https://data.mendeley.com/datasets/h4df4mgrfb/3
 Run-to-failure com spall natural | Rolamentos (4 experimentos run-to-failure) | Aceleração horizontal, aceleração vertical, sinal do encoder
 
 ## HUST Bearing Dataset (Hanoi University of Science and Technology)
-Frente: RUL & Diagnóstico com IA | Status: Ambígua: não foi possível decidir se a licença permite o uso | Risco legal: ambíguo | Licença: Aberto | Link: https://data.mendeley.com/datasets/cbv7jyx4p9
+Frente: Vida útil e diagnóstico | Status: Ambígua: não foi possível decidir se a licença permite o uso | Risco legal: ambíguo | Licença: Aberto | Link: https://data.mendeley.com/datasets/cbv7jyx4p9
 Vibração de rolamentos com falhas simples e duplas em 5 tipos de rolamento | Rolamentos 6204, 6205, 6206, 6207, 6208 (KG Bearing India) | Vibração (51.2 kHz, 10s), 6 tipos de defeitos em 5 rolamentos × 3 cargas
 
 ## MFPT Bearing Fault Dataset
-Frente: RUL & Diagnóstico com IA | Status: Indisponível na fonte oficial | Risco legal: ambíguo | Licença: indeterminada (fonte oficial descontinuada, so mirrors nao-oficiais sem licenca propria) | Link: https://www.mfpt.org/fault-data-sets/
+Frente: Vida útil e diagnóstico | Status: Indisponível na fonte oficial | Risco legal: ambíguo | Licença: indeterminada (fonte oficial descontinuada, so mirrors nao-oficiais sem licenca propria) | Link: https://www.mfpt.org/fault-data-sets/
 Vibração de rolamentos — laboratório + mundo real | Rolamentos NICE (test rig) + rolamentos reais de turbina eólica | Aceleração gs, sampling rate sr, shaft speed rate, load weight, BPFO, BPFI, FTF, BSF
 
 ## JNU Bearing Dataset (Jiangnan University)
-Frente: RUL & Diagnóstico com IA | Status: Confirmada, mas com restrição de licença | Risco legal: ambíguo | Licença: Aberto | Link: https://github.com/ClarkGableWang/JNU-Bearing-Dataset
+Frente: Vida útil e diagnóstico | Status: Confirmada, mas com restrição de licença | Risco legal: ambíguo | Licença: Aberto | Link: https://github.com/ClarkGableWang/JNU-Bearing-Dataset
 Vibração de rolamentos com falhas artificiais em 3 velocidades | Motor de indução Mitsubishi SB-JR + acelerômetro PCB MA352A60 | Vibração vertical (50 kHz), 4 estados × 3 velocidades
 
 ## HIT Inter-shaft Bearing Fault Dataset (Aero-engine)
-Frente: RUL & Diagnóstico com IA | Status: Confirmada, mas com restrição de licença | Risco legal: ambíguo | Licença: Aberto | Link: https://github.com/HouLeiHIT/HIT-dataset
+Frente: Vida útil e diagnóstico | Status: Confirmada, mas com restrição de licença | Risco legal: ambíguo | Licença: Aberto | Link: https://github.com/HouLeiHIT/HIT-dataset
 Vibração de rolamento inter-eixo em aero-motor real | Aero-motor real com rolamento inter-eixo (artificial fault) | Deslocamento do rotor LP (2 sensores), aceleração do casing (4 sensores), 28 grupos de velocidade HP/LP
 
 ## SCA Bearing Dataset (Pulp Mill - Industrial Real)
-Frente: RUL & Diagnóstico com IA | Status: Ambígua: não foi possível decidir se a licença permite o uso | Risco legal: ambíguo | Licença: Aberto | Link: https://data.mendeley.com/datasets/tdn96mkkpt
+Frente: Vida útil e diagnóstico | Status: Ambígua: não foi possível decidir se a licença permite o uso | Risco legal: ambíguo | Licença: Aberto | Link: https://data.mendeley.com/datasets/tdn96mkkpt
 Vibração de falhas naturais em moinho de celulose operacional | Máquinas de moinho de celulose (2019-2022) | Vibração bruta (.mat), timestamps, velocidade, labels de falha
 
 ## Politecnico di Torino Spherical Roller Bearing Dataset
-Frente: RUL & Diagnóstico com IA | Status: Confirmada, mas com restrição de licença | Risco legal: bloqueado | Licença: Verificar | Link: https://zenodo.org/records/14856938
+Frente: Vida útil e diagnóstico | Status: Confirmada, mas com restrição de licença | Risco legal: bloqueado | Licença: Verificar | Link: https://zenodo.org/records/14856938
 Vibração, temperatura e velocidade de rolamentos esféricos grandes | SKF spherical roller bearings (aplicações industriais pesadas) | Vibração, temperatura, velocidade || PENDENCIA 2026-09-18 (Claude/chat): URL atual e a do agregador (awesome-bearing-dataset), nao a pagina especifica deste dataset - precisa de busca dedicada pra achar o link proprio. || CORRIGIDO 2026-09-19 (PP-32): URL trocada do agregador (awesome-bearing-dataset) pro Zenodo, fonte primária real (Di Maggio, Giorio, Delprete, Brusa — ISED/Politecnico di Torino, multi-defeito em rolamentos esféricos SKF 22240 CCK/W33).
 
 ## University of Arkansas Single & Double Fault Dataset
-Frente: RUL & Diagnóstico com IA | Status: Confirmada, mas com restrição de licença | Risco legal: restrito | Licença: Aberto | Link: https://doi.org/10.6084/m9.figshare.22693120.v1
+Frente: Vida útil e diagnóstico | Status: Confirmada, mas com restrição de licença | Risco legal: restrito | Licença: Aberto | Link: https://doi.org/10.6084/m9.figshare.22693120.v1
 Vibração de falhas simples e compostas em máquinas rotativas | SpectraQuest fault simulator | Vibração (6.400 Hz, ~10s), 39 cenários de falha || PENDENCIA 2026-09-18 (Claude/chat): URL atual e a do agregador (awesome-bearing-dataset), nao a pagina especifica deste dataset - precisa de busca dedicada pra achar o link proprio. || CORRIGIDO 2026-09-19 (PP-32): URL trocada do agregador (awesome-bearing-dataset) pro Figshare, fonte primária real (Marshall & Jensen 2023, Data in Brief, DOI 10.1016/j.dib.2023.109358 — 38 cenários de falha única/dupla + 1 baseline saudável). Artigo companion é open access sob licença Creative Commons (não lida literalmente qual variante).
 
 ## UdS Bearing Dataset (Saarland University)
-Frente: RUL & Diagnóstico com IA | Status: Ambígua: não foi possível decidir se a licença permite o uso | Risco legal: ambíguo | Licença: Aberto | Link: https://www.lmt.uni-saarland.de/
+Frente: Vida útil e diagnóstico | Status: Ambígua: não foi possível decidir se a licença permite o uso | Risco legal: ambíguo | Licença: Aberto | Link: https://www.lmt.uni-saarland.de/
 Acelerômetros de rolamentos cilíndricos para domain adaptation | 3 rolamentos cilíndricos (B10, B20, B30) | Aceleração, posição do rolamento (1, 2, 3), velocidade (383-960 rpm), força (1-3)
 
 ## ZeMA Electromechanical Axis (EA) Dataset
-Frente: RUL & Diagnóstico com IA | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: Aberto | Link: https://doi.org/10.5281/zenodo.5185953
+Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: Aberto | Link: https://doi.org/10.5281/zenodo.5185953
 Dados de eixo eletromecânico para condition monitoring | Eixo eletromecânico (ZeMA gGmbH) | Corrente, tensão, posição, velocidade, temperatura, força
 
 ## Open Guided Waves (OGW) Dataset
-Frente: RUL & Diagnóstico com IA | Status: Confirmada, mas com restrição de licença | Risco legal: ambíguo | Licença: Aberto | Link: https://openguidedwaves.de/
+Frente: Vida útil e diagnóstico | Status: Confirmada, mas com restrição de licença | Risco legal: ambíguo | Licença: Aberto | Link: https://openguidedwaves.de/
 Dados de guided waves para structural health monitoring | Estruturas com sensores de guided waves | Sinais de guided waves, temperatura, posição do dano
 
 ## NASA FEMTO/PRONOSTIA Bearing Dataset
-Frente: RUL & Diagnóstico com IA | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: Aberto (NASA) | Link: https://phm-datasets.s3.amazonaws.com/NASA/10.+FEMTO+Bearing.zip
+Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: Aberto (NASA) | Link: https://phm-datasets.s3.amazonaws.com/NASA/10.+FEMTO+Bearing.zip
 Run-to-failure experiments em rolamentos (accelerated life tests) | Rolamentos testados na plataforma PRONOSTIA (FEMTO-ST Institute, Besançon, França) | Vibração (2 acelerômetros), temperatura, carga, velocidade de rotação
 
 ## CWRU Bearing Dataset (Zenodo - Corrected & Cleaned)
-Frente: RUL & Diagnóstico com IA | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: Aberto | Link: https://zenodo.org/records/10987113
+Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: Aberto | Link: https://zenodo.org/records/10987113
 Vibração de rolamentos saudáveis e com falhas (corrigido e limpo) | Motor 2 HP Reliance Electric, rolamentos com falhas EDM (0.007-0.040 polegadas) | Aceleração DE (12/48 kHz), FE (12 kHz), BA, 4 cargas (0-3 HP), 4 diâmetros de falha, 3 tipos de falha (IR, B, OR)
 
 ## XJTU-SY Bearing Dataset (Run-to-Failure)
-Frente: RUL & Diagnóstico com IA | Status: Confirmada, mas com restrição de licença | Risco legal: ambíguo | Licença: Aberto | Link: https://github.com/WangBiaoXJTU/xjtu-sy-bearing-datasets (fonte primaria oficial; download real hospedado em MediaFire/MEGA/Baidu Netdisk linkados desta pagina)
+Frente: Vida útil e diagnóstico | Status: Confirmada, mas com restrição de licença | Risco legal: ambíguo | Licença: Aberto | Link: https://github.com/WangBiaoXJTU/xjtu-sy-bearing-datasets (fonte primaria oficial; download real hospedado em MediaFire/MEGA/Baidu Netdisk linkados desta pagina)
 Run-to-failure vibration data de 15 rolamentos | Rolamentos de esferas de sulco profundo (PCB 352C33 acelerômetros) | Vibração horizontal e vertical (25.6 kHz, 32768 pontos = 1.28s), 3 condições operacionais
 
 ## Shaft Angular Misalignment Dataset
-Frente: RUL & Diagnóstico com IA | Status: Verificada uma vez | Risco legal: ambíguo | Licença: Provável CC BY 4.0 (licença padrão da plataforma Mendeley Data para datasets publicados) — NÃO confirmado literalmente nesta página específica; autor pode ter trocado a licença padrão no submission, e a página bloqueia fetch direto (bot detection) pra verificação literal | Link: https://data.mendeley.com/datasets/kf96jx9dzf/1
+Frente: Vida útil e diagnóstico | Status: Verificada uma vez | Risco legal: ambíguo | Licença: Provável CC BY 4.0 (licença padrão da plataforma Mendeley Data para datasets publicados) — NÃO confirmado literalmente nesta página específica; autor pode ter trocado a licença padrão no submission, e a página bloqueia fetch direto (bot detection) pra verificação literal | Link: https://data.mendeley.com/datasets/kf96jx9dzf/1
 Detecção/diagnóstico de desalinhamento de eixo
 
 ## Shaft Misalignment Data (Inter-component Phase Processing)
-Frente: RUL & Diagnóstico com IA | Status: Verificada uma vez | Risco legal: ambíguo | Licença: Provável CC BY 4.0 (licença padrão da plataforma Mendeley Data para datasets publicados) — NÃO confirmado literalmente nesta página específica; autor pode ter trocado a licença padrão no submission, e a página bloqueia fetch direto (bot detection) pra verificação literal | Link: https://data.mendeley.com/datasets/pt9mjcvghd/1
+Frente: Vida útil e diagnóstico | Status: Verificada uma vez | Risco legal: ambíguo | Licença: Provável CC BY 4.0 (licença padrão da plataforma Mendeley Data para datasets publicados) — NÃO confirmado literalmente nesta página específica; autor pode ter trocado a licença padrão no submission, e a página bloqueia fetch direto (bot detection) pra verificação literal | Link: https://data.mendeley.com/datasets/pt9mjcvghd/1
 Desalinhamento de eixo, processamento de fase entre componentes
 
 ## Shaft Orbits Dataset (desalinhamento paralelo e angular)
-Frente: RUL & Diagnóstico com IA | Status: Verificada uma vez | Risco legal: ambíguo | Licença: Provável CC BY 4.0 (licença padrão da plataforma Mendeley Data para datasets publicados) — NÃO confirmado literalmente nesta página específica; autor pode ter trocado a licença padrão no submission, e a página bloqueia fetch direto (bot detection) pra verificação literal | Link: https://data.mendeley.com/datasets/8b33tx79wt/1
+Frente: Vida útil e diagnóstico | Status: Verificada uma vez | Risco legal: ambíguo | Licença: Provável CC BY 4.0 (licença padrão da plataforma Mendeley Data para datasets publicados) — NÃO confirmado literalmente nesta página específica; autor pode ter trocado a licença padrão no submission, e a página bloqueia fetch direto (bot detection) pra verificação literal | Link: https://data.mendeley.com/datasets/8b33tx79wt/1
 Órbitas de eixo para diagnóstico de desalinhamento
