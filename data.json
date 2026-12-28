@@ -11,16 +11,16 @@
    "desc": "Vibração, acústica, temperatura, pressão, vazão — como a máquina \"fala\" antes de quebrar."
   },
   "rul_ia": {
-   "nome": "RUL & Diagnóstico com IA",
-   "desc": "Vida útil remanescente, detecção de falha e anomalia — os datasets clássicos de ML em manutenção."
+   "nome": "Vida útil e diagnóstico",
+   "desc": "Quanto tempo resta e como detectar falha ou anomalia — datasets clássicos da área."
   },
   "iiot_twin": {
    "nome": "IIoT, Edge & Digital Twin",
    "desc": "Sensoriamento conectado e réplicas digitais de ativos — o lado \"indústria 4.0\"."
   },
   "ia_generativa": {
-   "nome": "IA Generativa aplicada",
-   "desc": "LLMs lendo ordem de serviço, relatório de falha e manual técnico."
+   "nome": "Texto e relatórios",
+   "desc": "Ferramentas que leem ordem de serviço, relatório de falha e manual técnico."
   },
   "gestao": {
    "nome": "Gestão da Manutenção",
