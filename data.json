@@ -767,7 +767,7 @@
    "oferece": "Dados de manufatura de semicondutores para quality prediction | Processo de fabricação de semicondutores | 590 features de sensores, pass/fail label",
    "status": "CONFIRMADO",
    "risco_legal": "OK",
-   "licenca": "Aberto",
+   "licenca": "CC BY 4.0 (página UCI)",
    "tipo_fonte": "Catálogo/Datasheet comercial",
    "macro_categorias": [
     "manutencao_preditiva"
@@ -790,7 +790,7 @@
    "oferece": "Vibração de gearbox de turbina eólica (dinamômetro + campo) | Gearbox de turbina eólica (saudável e danificado) | Acelerômetros (múltiplos eixos), RPM do high-speed shaft",
    "status": "CONFIRMADO",
    "risco_legal": "OK",
-   "licenca": "Aberto",
+   "licenca": "CC BY 4.0 (metadado data.gov)",
    "tipo_fonte": "Catálogo/Datasheet comercial",
    "macro_categorias": [
     "manutencao_preditiva"
@@ -3170,7 +3170,7 @@
    "oferece": "Curadoria de datasets de rolamentos | Rolamentos e máquinas rotativas | Links e metadados",
    "status": "CONFIRMADO",
    "risco_legal": "AMBIGUO",
-   "licenca": "Aberto",
+   "licenca": "MIT (repositório; pode não cobrir os dados)",
    "tipo_fonte": "Catálogo/Datasheet comercial",
    "macro_categorias": [
     "equipamento"
