@@ -145,11 +145,11 @@ Frente: Fundamentos de Confiabilidade | Status: Verificada uma vez | Risco legal
 Incidentes e taxas de falha de trocadores de calor
 
 ## SECOM - Semiconductor Manufacturing Process Data
-Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: Aberto | Link: https://archive.ics.uci.edu/ml/datasets/SECOM
+Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: CC BY 4.0 (página UCI) | Link: https://archive.ics.uci.edu/ml/datasets/SECOM
 Dados de manufatura de semicondutores para quality prediction | Processo de fabricação de semicondutores | 590 features de sensores, pass/fail label
 
 ## NREL Wind Turbine Gearbox Vibration Benchmark
-Frente: Sensoriamento & Dados de Campo | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: Aberto | Link: https://catalog.data.gov/dataset/wind-turbine-gearbox-condition-monitoring-vibration-analysis-benchmarking-datasets
+Frente: Sensoriamento & Dados de Campo | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: CC BY 4.0 (metadado data.gov) | Link: https://catalog.data.gov/dataset/wind-turbine-gearbox-condition-monitoring-vibration-analysis-benchmarking-datasets
 Vibração de gearbox de turbina eólica (dinamômetro + campo) | Gearbox de turbina eólica (saudável e danificado) | Acelerômetros (múltiplos eixos), RPM do high-speed shaft
 
 ## MaintIE - Information Extraction from Maintenance Short Texts
@@ -549,7 +549,7 @@ Frente: Vida útil e diagnóstico | Status: Ambígua: não foi possível decidir
 Prognóstico em condições reais | Rolamentos | Vibração, temperatura
 
 ## Awesome Bearing Datasets (Curadoria)
-Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações independentes | Risco legal: ambíguo | Licença: Aberto | Link: https://github.com/VictorBauler/awesome-bearing-dataset
+Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações independentes | Risco legal: ambíguo | Licença: MIT (repositório; pode não cobrir os dados) | Link: https://github.com/VictorBauler/awesome-bearing-dataset
 Curadoria de datasets de rolamentos | Rolamentos e máquinas rotativas | Links e metadados
 
 ## DOE Gearbox Fault Diagnosis Data
