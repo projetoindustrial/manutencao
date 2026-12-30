@@ -3674,7 +3674,7 @@
    "oferece": "Dados de eixo eletromecânico para condition monitoring | Eixo eletromecânico (ZeMA gGmbH) | Corrente, tensão, posição, velocidade, temperatura, força",
    "status": "CONFIRMADO",
    "risco_legal": "OK",
-   "licenca": "Aberto",
+   "licenca": "CC BY",
    "tipo_fonte": "Catálogo/Datasheet comercial",
    "macro_categorias": [
     "equipamento"
