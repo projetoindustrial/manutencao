@@ -1,6 +1,6 @@
 # Manutenção — fontes de dado para manutenção preditiva
 
-> 157 fontes de dado em 8 frentes; verificação: 89 confirmadas em duas verificações independentes, 35 verificadas uma vez, 17 confirmadas com restrição de licença, 14 ambíguas, 1 não verificada (ferramenta de verificação bloqueada pelo site) e 1 indisponível na fonte oficial; risco legal: 64 de uso livre confirmado, 62 ambíguas, 23 restritas e 8 bloqueadas.
+> 157 fontes de dado em 8 frentes; verificação: 89 confirmadas em duas verificações independentes, 35 verificadas uma vez, 17 confirmadas com restrição de licença, 14 ambíguas, 1 não verificada (ferramenta de verificação bloqueada pelo site) e 1 indisponível na fonte oficial; risco legal: 63 de uso livre confirmado, 62 ambíguas, 24 restritas e 8 bloqueadas.
 
 ## Páginas
 - [Frentes de estudo](https://projetoindustrial.github.io/manutencao/frentes/)
@@ -537,7 +537,7 @@ Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações in
 Benchmark clássico de falhas | Rolamentos de motor de indução | Vibração, velocidade, carga
 
 ## Paderborn University Bearing Dataset
-Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: CC BY-NC 4.0 (uso não comercial) | Link: https://mb.uni-paderborn.de/kat/forschung/datacenter/bearing-datacenter/
+Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações independentes | Risco legal: restrito | Licença: CC BY-NC 4.0 (uso não comercial) | Link: https://mb.uni-paderborn.de/kat/forschung/datacenter/bearing-datacenter/
 Falhas artificiais e naturais | Rolamentos | Vibração, corrente do motor
 
 ## MAFAULDA
