@@ -1043,7 +1043,7 @@
    "oferece": "Dados de liberação de hidrocarbonetos e falhas offshore",
    "status": "VERIFICADO",
    "risco_legal": "OK",
-   "licenca": "Aberto (relatórios agregados)",
+   "licenca": "Open Government Licence v3.0",
    "tipo_fonte": "Base de dados institucional/governamental",
    "macro_categorias": [
     "manutencao_preditiva"
@@ -1370,7 +1370,7 @@
    "oferece": "Vibração de máquina em escala laboratorial | Máquina rotativa em bancada | Vibração, 4 condições: normal, unbalance, misalignment, bearing fault",
    "status": "CONFIRMADO",
    "risco_legal": "OK",
-   "licenca": "Aberto",
+   "licenca": "CC BY",
    "tipo_fonte": "Catálogo/Datasheet comercial",
    "macro_categorias": [
     "manutencao_preditiva"
@@ -3758,7 +3758,7 @@
    "oferece": "Vibração de rolamentos saudáveis e com falhas (corrigido e limpo) | Motor 2 HP Reliance Electric, rolamentos com falhas EDM (0.007-0.040 polegadas) | Aceleração DE (12/48 kHz), FE (12 kHz), BA, 4 cargas (0-3 HP), 4 diâmetros de falha, 3 tipos de falha (IR, B, OR)",
    "status": "CONFIRMADO",
    "risco_legal": "OK",
-   "licenca": "Aberto",
+   "licenca": "CC BY",
    "tipo_fonte": "Catálogo/Datasheet comercial",
    "macro_categorias": [
     "equipamento"
