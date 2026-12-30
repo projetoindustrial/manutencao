@@ -3086,7 +3086,7 @@
    "oferece": "Falhas artificiais e naturais | Rolamentos | Vibração, corrente do motor",
    "status": "CONFIRMADO",
    "risco_legal": "OK",
-   "licenca": "Aberto",
+   "licenca": "CC BY-NC 4.0 (uso não comercial)",
    "tipo_fonte": "Catálogo/Datasheet comercial",
    "macro_categorias": [
     "equipamento"
@@ -3394,7 +3394,7 @@
    "oferece": "Diagnóstico de falhas em rolamentos - corrente + vibração | Rolamentos 6203 (32 estados: 6 saudáveis + 26 danificados) | Corrente do motor (2 fases), vibração, velocidade, torque, carga radial, temperatura",
    "status": "CONFIRMADO",
    "risco_legal": "RESTRITO",
-   "licenca": "CC BY-NC 4.0",
+   "licenca": "CC BY-NC 4.0 (uso não comercial)",
    "tipo_fonte": "Catálogo/Datasheet comercial",
    "macro_categorias": [
     "equipamento"
