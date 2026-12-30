@@ -537,7 +537,7 @@ Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações in
 Benchmark clássico de falhas | Rolamentos de motor de indução | Vibração, velocidade, carga
 
 ## Paderborn University Bearing Dataset
-Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: Aberto | Link: https://mb.uni-paderborn.de/kat/forschung/datacenter/bearing-datacenter/
+Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: CC BY-NC 4.0 (uso não comercial) | Link: https://mb.uni-paderborn.de/kat/forschung/datacenter/bearing-datacenter/
 Falhas artificiais e naturais | Rolamentos | Vibração, corrente do motor
 
 ## MAFAULDA
@@ -581,7 +581,7 @@ Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações in
 Falhas múltiplas em motor de indução | Motores de 1, 3, 5, 7.5 HP + rolamentos | Corrente 3-fase (100 kHz), vibração z-axis (25.6 kHz), torque (25.6 kHz), RPM
 
 ## Paderborn University Bearing Dataset (KAt DataCenter)
-Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações independentes | Risco legal: restrito | Licença: CC BY-NC 4.0 | Link: https://mb.uni-paderborn.de/kat/forschung/bearing-datacenter/data-sets-and-download
+Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações independentes | Risco legal: restrito | Licença: CC BY-NC 4.0 (uso não comercial) | Link: https://mb.uni-paderborn.de/kat/forschung/bearing-datacenter/data-sets-and-download
 Diagnóstico de falhas em rolamentos - corrente + vibração | Rolamentos 6203 (32 estados: 6 saudáveis + 26 danificados) | Corrente do motor (2 fases), vibração, velocidade, torque, carga radial, temperatura
 
 ## UNSW Bearing Dataset (Run-to-Failure)
