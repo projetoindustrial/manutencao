@@ -193,7 +193,7 @@ Frente: Sensoriamento & Dados de Campo | Status: Confirmada em duas verificaçõ
 Sinais multivariados sincronizados de sistema eletromecânico | Bancada eletromecânica flexível (motor + carga) | Vibração (acelerômetro), corrente elétrica (3 fases), temperatura, velocidade de rotação
 
 ## UK HSE ROGI (Offshore Oil and Gas Incident)
-Frente: Fundamentos de Confiabilidade | Status: Verificada uma vez | Risco legal: uso livre | Licença: Aberto (relatórios agregados) | Link: https://www.hse.gov.uk/offshore/omar/rogi.htm
+Frente: Fundamentos de Confiabilidade | Status: Verificada uma vez | Risco legal: uso livre | Licença: Open Government Licence v3.0 | Link: https://www.hse.gov.uk/offshore/omar/rogi.htm
 Dados de liberação de hidrocarbonetos e falhas offshore
 
 ## Exida SILSafe Data
@@ -249,7 +249,7 @@ Frente: Sensoriamento & Dados de Campo | Status: Confirmada em duas verificaçõ
 Séries temporais multivariadas de sensores industriais | Sistema industrial genérico | Temperatura, vibração, pressão, horas operacionais, índice de eficiência, estado do sistema, performance score
 
 ## Lab-Scale Vibration Analysis Dataset (Zenodo)
-Frente: Sensoriamento & Dados de Campo | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: Aberto | Link: https://zenodo.org/record/7006575
+Frente: Sensoriamento & Dados de Campo | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: CC BY | Link: https://zenodo.org/record/7006575
 Vibração de máquina em escala laboratorial | Máquina rotativa em bancada | Vibração, 4 condições: normal, unbalance, misalignment, bearing fault
 
 ## NASA Prognostics Data Repository - IMS Bearing Dataset
@@ -633,7 +633,7 @@ Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações in
 Run-to-failure experiments em rolamentos (accelerated life tests) | Rolamentos testados na plataforma PRONOSTIA (FEMTO-ST Institute, Besançon, França) | Vibração (2 acelerômetros), temperatura, carga, velocidade de rotação
 
 ## CWRU Bearing Dataset (Zenodo - Corrected & Cleaned)
-Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: Aberto | Link: https://zenodo.org/records/10987113
+Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: CC BY | Link: https://zenodo.org/records/10987113
 Vibração de rolamentos saudáveis e com falhas (corrigido e limpo) | Motor 2 HP Reliance Electric, rolamentos com falhas EDM (0.007-0.040 polegadas) | Aceleração DE (12/48 kHz), FE (12 kHz), BA, 4 cargas (0-3 HP), 4 diâmetros de falha, 3 tipos de falha (IR, B, OR)
 
 ## XJTU-SY Bearing Dataset (Run-to-Failure)
