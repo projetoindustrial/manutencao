@@ -10,7 +10,7 @@ const n=()=>d.querySelectorAll('.entry').length;
 const set=(id,v)=>{const e=d.getElementById(id);e.value=v;e.dispatchEvent(new w.Event(id==='verifBox'?'change':'input',{bubbles:true}))};
 setTimeout(()=>{
  ok(t('#statTotal')==='157','estatística total = 157 ('+t('#statTotal')+')');
- ok(t('#statOk')==='64','estatística uso livre = 64 ('+t('#statOk')+')');
+ ok(t('#statOk')==='63','estatística uso livre = 63 ('+t('#statOk')+')');
  ok(n()===20,'abre com 20 fontes (de 157) → '+n());
  ok(/157 de 157 fontes · exibindo 20/.test(t('#countLine')),'contador: '+t('#countLine'));
  ok(/Mostrar mais 20 \(restam 137\)/.test(t('#moreBtn')||''),'botão: '+t('#moreBtn'));
@@ -23,7 +23,7 @@ setTimeout(()=>{
  d.querySelector('.module[data-cluster="rul_ia"]').click(); console.log('     frente RUL + confirmada:',t('#countLine'));
  d.querySelector('.module[data-cluster="rul_ia"]').click(); set('verifBox','');
  d.getElementById('onlyOk').checked=true; d.getElementById('onlyOk').dispatchEvent(new w.Event('change',{bubbles:true}));
- ok(/64 de 157/.test(t('#countLine')),'"só uso livre confirmado": '+t('#countLine'));
+ ok(/63 de 157/.test(t('#countLine')),'"só uso livre confirmado": '+t('#countLine'));
  d.getElementById('onlyOk').checked=false; d.getElementById('onlyOk').dispatchEvent(new w.Event('change',{bubbles:true}));
  set('searchBox','zzzzzz'); ok(/Nenhuma fonte bate/.test(t('#logbook')),'estado vazio com busca sem resultado'); ok(!d.getElementById('moreBtn'),'sem botão "mais" no estado vazio');
  set('verifBox','ambigua'); d.getElementById('clearFilters').click();

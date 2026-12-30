@@ -17,4 +17,4 @@ A OFL permite uso, redistribuição e modificação, inclusive comercial, desde 
 
 `dados/catalogo.jsonl` (e as demais exportações do catálogo) descreve 157 fontes de terceiros (conjuntos de dados, catálogos e datasheets, artigos). O repositório guarda **nome, endereço, resumo e a licença declarada na origem**; não redistribui o conteúdo dessas fontes, que segue a licença de cada titular.
 
-Classificação de risco legal por item (campo `risco_legal`): OK (65); AMBIGUO (60); RESTRITO (23); BLOQUEADO (8); ABERTO (1). **Itens `RESTRITO`, `BLOQUEADO` ou `AMBIGUO` não devem ser tratados como livres**; confirme a licença na fonte antes de reutilizar.
+Classificação de risco legal por item (campo `risco_legal`): OK (64); AMBIGUO (60); RESTRITO (24); BLOQUEADO (8); ABERTO (1). **Itens `RESTRITO`, `BLOQUEADO` ou `AMBIGUO` não devem ser tratados como livres**; confirme a licença na fonte antes de reutilizar.
