@@ -621,7 +621,7 @@ Frente: Vida útil e diagnóstico | Status: Ambígua: não foi possível decidir
 Acelerômetros de rolamentos cilíndricos para domain adaptation | 3 rolamentos cilíndricos (B10, B20, B30) | Aceleração, posição do rolamento (1, 2, 3), velocidade (383-960 rpm), força (1-3)
 
 ## ZeMA Electromechanical Axis (EA) Dataset
-Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: Aberto | Link: https://doi.org/10.5281/zenodo.5185953
+Frente: Vida útil e diagnóstico | Status: Confirmada em duas verificações independentes | Risco legal: uso livre | Licença: CC BY | Link: https://doi.org/10.5281/zenodo.5185953
 Dados de eixo eletromecânico para condition monitoring | Eixo eletromecânico (ZeMA gGmbH) | Corrente, tensão, posição, velocidade, temperatura, força
 
 ## Open Guided Waves (OGW) Dataset
